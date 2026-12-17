@@ -123,7 +123,7 @@ class Particle {
 }
 
 function saveArtwork() {
-  saveCanvas("Love u babe", "png");
+  saveCanvas("Image of Me", "png");
 }
 
 function clearArtwork() {
